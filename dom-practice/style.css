@@ -1,0 +1,14 @@
+#box {
+    padding: 20px;
+    margin: 10px;
+    border: 1px solid black;
+}
+
+.active {
+    background-color: green;
+    color: white;
+}
+
+form, p, input, ul {
+    margin: 10px;
+}
